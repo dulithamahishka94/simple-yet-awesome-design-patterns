@@ -113,10 +113,3 @@ app/Domains/FactoryMethod/
 ├── MainlandOffice.php
 └── PostOffice.php
 ```
-
-## Differences from the articles
-
-The class code is the same as the code in the articles. The articles show each example as one script, so this repository makes these changes:
-
-- Each class is in its own file, with a namespace and a `declare(strict_types=1)` line.
-- The usage code at the end of each article is in the `Demo` class of the domain.
