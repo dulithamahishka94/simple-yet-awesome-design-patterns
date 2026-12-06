@@ -31,6 +31,13 @@ final class SingletonTest extends TestCase
         $this->assertSame($connection, DatabaseConnection::getInstance()->getConnection());
     }
 
+    public function test_the_instance_cannot_be_cloned(): void
+    {
+        $this->expectException(\Error::class);
+
+        clone DatabaseConnection::getInstance();
+    }
+
     public function test_the_constructor_cannot_be_called_from_outside(): void
     {
         $this->assertTrue((new \ReflectionMethod(DatabaseConnection::class, '__construct'))->isPrivate());

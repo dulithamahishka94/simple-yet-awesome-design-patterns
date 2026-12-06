@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Domains\Singleton;
 
+use Exception;
 use PDO;
 
 class DatabaseConnection {
@@ -18,7 +19,7 @@ class DatabaseConnection {
 
     public static function getInstance() {
         if (!self::$instance) {
-            self::$instance = new DatabaseConnection(); // Think of this PDO as the database connection.
+            self::$instance = new DatabaseConnection();
         }
 
         return self::$instance;
@@ -26,5 +27,12 @@ class DatabaseConnection {
 
     public function getConnection() {
         return $this->connection;
+    }
+
+    // Block the two other ways to make a second object: clone and unserialize.
+    private function __clone() {}
+
+    public function __wakeup() {
+        throw new Exception('Cannot unserialize a singleton.');
     }
 }

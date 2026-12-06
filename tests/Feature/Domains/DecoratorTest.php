@@ -19,8 +19,8 @@ final class DecoratorTest extends TestCase
     {
         $this->expectOutputString(<<<'TXT'
             Order Details : Basic Bubble Tea With 1 x Milk. With 1 x Sugar. With 1 x Sugar. With 1 x Jell-O Bubbles.
-            Total Amount : BR 3.8
-            TXT.PHP_EOL);
+            Total Amount : BR 3.80
+            TXT);
 
         (new Demo)->run();
     }

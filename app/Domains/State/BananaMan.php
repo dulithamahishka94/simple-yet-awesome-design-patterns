@@ -18,7 +18,7 @@ class BananaMan
         $this->state = $state;
     }
     
-    public function changeState()
+    public function act()
     {
         $this->state->doYourThing();
     }

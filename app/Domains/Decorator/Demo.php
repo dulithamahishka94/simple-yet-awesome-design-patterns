@@ -28,6 +28,6 @@ final class Demo
         echo 'Order Details : ' . $basicBubbleTea->description() . PHP_EOL;
 
         // Total amount.
-        echo 'Total Amount : BR ' . $basicBubbleTea->cost() . PHP_EOL;
+        echo 'Total Amount : BR ' . number_format($basicBubbleTea->cost(), 2);
     }
 }

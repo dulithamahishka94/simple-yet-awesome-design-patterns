@@ -1,8 +1,8 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "laravel/laravel",
+    "name": "dulitharajapaksha/simple-yet-awesome-design-patterns",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
+    "description": "Working code from the Design Patterns 101 series on Simple Yet Awesome.",
     "keywords": ["laravel", "framework"],
     "license": "MIT",
     "require": {

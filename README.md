@@ -1,4 +1,4 @@
-# Blog Examples
+# Simple Yet Awesome Design Patterns
 
 This repository holds the working code from the [Design Patterns 101](https://dulitharajapaksha.com/series/design-patterns-101) series. The series is on [Simple Yet Awesome](https://dulitharajapaksha.com).
 
@@ -62,8 +62,8 @@ These patterns control how objects share work and talk to each other.
 ## Installation
 
 ```bash
-git clone <repository-url> blog-examples
-cd blog-examples
+git clone <repository-url> simple-yet-awesome-design-patterns
+cd simple-yet-awesome-design-patterns
 composer install
 cp .env.example .env
 php artisan key:generate
@@ -116,11 +116,7 @@ app/Domains/FactoryMethod/
 
 ## Differences from the articles
 
-The class code is the same as the code in the articles. The articles show each example as one script, so this repository adds a namespace and a `declare(strict_types=1)` line to each file.
+The class code is the same as the code in the articles. The articles show each example as one script, so this repository makes these changes:
 
-Four of the older articles show code that does not run as written, or that does nothing. This repository changes that code as follows:
-
-- Singleton: `new PDO()` needs a connection string, so the example uses `new PDO('sqlite::memory:')`. `getConnection()` returned `$this->conn`, which does not exist. It now returns `$this->connection`.
-- Observer: the article leaves `removeBank()` empty. This repository removes the bank from the list. The bank output uses a new line in place of the HTML `<br>` tag.
-- State: the article leaves each state empty, with a comment only. Each state now prints one line that says what the comment says.
-- Decorator: the demo prints the order details and the total on separate lines.
+- Each class is in its own file, with a namespace and a `declare(strict_types=1)` line.
+- The usage code at the end of each article is in the `Demo` class of the domain.
