@@ -118,7 +118,7 @@ app/Domains/FactoryMethod/
 
 The class code is the same as the code in the articles. The articles show each example as one script, so this repository adds a namespace and a `declare(strict_types=1)` line to each file.
 
-The six older articles (Observer, Adapter, Strategy, Decorator, Singleton and State) show some code that does not run as written. This repository changes that code as follows:
+Four of the older articles show code that does not run as written, or that does nothing. This repository changes that code as follows:
 
 - Singleton: `new PDO()` needs a connection string, so the example uses `new PDO('sqlite::memory:')`. `getConnection()` returned `$this->conn`, which does not exist. It now returns `$this->connection`.
 - Observer: the article leaves `removeBank()` empty. This repository removes the bank from the list. The bank output uses a new line in place of the HTML `<br>` tag.
